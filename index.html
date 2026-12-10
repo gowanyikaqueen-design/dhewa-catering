@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DHEWA Catering - Harare</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800" alt="DHEWA Event">
+<div>
+<p>✦ DHEWA CATERING - HARARE</p>
+<h1>Let's make<br>your events<br>come to life</h1>
+<p>Food • Tents • Cakes • Braai • Decor</p>
+<button class="btn" onclick="bookNow()">BOOK NOW ON WHATSAPP</button>
+<p style="font-size:13px;margin-top:10px">📞 +263 77 XXX XXXX | Harare, Zimbabwe</p>
+</div>
+</div>
+<section>
+<h2>Dhewa is built on love,<br>good food and great service</h2>
+<p style="color:#555;margin-top:12px;max-width:600px;margin-left:auto;margin-right:auto">At DHEWA Catering, we don't just cook food — we create beautiful events where life happens and families celebrate.</p>
+<img id="mainImg" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800" style="margin-top:18px">
+<div class="gallery" style="display:flex;justify-content:center;gap:8px;margin-top:10px">
+<img class="active" onclick="changePic(this,'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800')" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=200">
+<img onclick="changePic(this,'https://images.unsplash.com/photo-1555244162-803834f70033?w=800')" src="https://images.unsplash.com/photo-1555244162-803834f70033?w=200">
+<img onclick="changePic(this,'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800')" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=200">
+</div>
+</section>
+<section class="blue">
+<h2>Count on DHEWA to look after your events</h2>
+<div class="boxes">
+<div class="box">✓ ON TIME, EVERY TIME</div>
+<div class="box">✓ WE COOK FRESH, WE COOK TASTY</div>
+<div class="box">✓ BRAAI & COOLER BOXES</div>
+<div class="box">✓ CAKES, TENTS & FRESH FOOD</div>
+</div>
+</section>
+<section class="dark">
+<h2>Our Services - Tap to See</h2>
+<div class="tabs">
+<button class="tab active" onclick="showMenu('food',this)">🍗 Catering & Food</button>
+<button class="tab" onclick="showMenu('tents',this)">⛺ Tents & Hire</button>
+<button class="tab" onclick="showMenu('cakes',this)">🎂 Cakes & Decor</button>
+</div>
+<div id="menuArea" class="cards"></div>
+</section>
+<section>
+<h2>💰 Quick Price Calculator</h2>
+<p>How many guests? We calculate for you!</p>
+<div class="calc">
+<label>Number of guests:</label>
+<input type="number" id="guests" value="50" oninput="calcPrice()">
+<label>What do you need?</label>
+<select id="service" onchange="calcPrice()">
+<option value="10">Catering Only - $10 / person</option>
+<option value="15">Catering + Tents - $15 / person</option>
+<option value="20">Full Package + Cake - $20 / person</option>
+</select>
+<h3 id="total" style="margin-top:10px;color:#0090ff">Total: $500</h3>
+<button class="btn" style="width:100%;margin-top:10px" onclick="bookNow()">BOOK THIS PACKAGE</button>
+</div>
+</section>
+<div class="stats">
+<div class="s1">100%<br>Events Catered</div>
+<div class="s2">5+<br>Years Experience</div>
+<div class="s3">Harare<br>We Deliver</div>
+</div>
+<section style="background:#f2f2f2">
+<h2>What our customers say</h2>
+<div class="review">
+<p id="reviewText">⭐⭐⭐⭐⭐ "Best food at our wedding! Everyone asked who cooked!"</p>
+<p><b id="reviewName">- Mai Chipo, Harare</b></p>
+<button class="btn2" onclick="nextReview()">Next Review →</button>
+</div>
+</section>
+<div class="footer">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600">
+<div>
+<h3>Book Us Today</h3>
+<a href="#" onclick="bookNow()">📞 +263 77 XXX XXXX</a>
+<p>✉️ dhewacatering@gmail.com</p>
+<p>📍 Harare, Zimbabwe</p>
+<p style="margin-top:15px"><b>OFFICE HOURS</b><br>Mon - Sat: 8am - 6pm<br>Sunday: Closed</p>
+<button class="btn" style="margin-top:15px" onclick="bookNow()">CHAT ON WHATSAPP</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+  </html>
